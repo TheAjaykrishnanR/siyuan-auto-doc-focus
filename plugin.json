@@ -1,0 +1,19 @@
+{
+  "name": "siyuan-auto-doc-focus",
+  "author": "Ajaykrishnan R",
+  "version": "0.1.0",
+  "displayName": {
+    "default": "Auto Doc Focus",
+    "zh_CN": "自动聚焦文档"
+  },
+  "description": {
+    "default": "Automatically focus the current note in the document tree when switching tabs.",
+    "zh_CN": "切换页签时自动在文档树中聚焦当前文档。"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh_CN": "README_zh_CN.md"
+  },
+  "minAppVersion": "2.10.0",
+  "icon": "iconFace"
+}
